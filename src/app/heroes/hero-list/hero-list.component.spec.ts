@@ -14,9 +14,9 @@ describe('HeroListComponent', () => {
     }).compileComponents();
   }));
 
-  it('should create the app', (() => {
+  it('should create hero list component', (() => {
     const fixture = TestBed.createComponent(HeroListComponent);
-    const app = fixture.debugElement.componentInstance;
-    expect(app).toBeTruthy();
+    const component = fixture.debugElement.componentInstance;
+    expect(component).toBeTruthy();
   }));
 });
