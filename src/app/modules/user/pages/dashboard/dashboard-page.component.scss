@@ -4,27 +4,31 @@
 @import 'bootstrap/scss/mixins';
 @import 'variables';
 
-.shopping-basket-container {
-  @include media-breakpoint-up(lg) {
-    max-width: 75%;
-  }
-
-  .shopping-basket {
-    height: rem(200px);
-    margin-top: -3rem;
-  }
+.card__hero-alter-ego {
+  font-size: 1.2rem;
+  font-weight: bold;
 }
 
-.weekend-container {
-  .weekend-text {
-    font-size: 1.1rem;
+.card__hero-real-name {
+  font-size: 0.9rem;
+}
+
+.dashboard__action-button {
+  border: none;
+  background: transparent;
+  align-items: center;
+  display: flex;
+
+  .fa-heart {
+    color: $red;
+    font-size: 1.3rem;
+
+    &:hover {
+      animation: fa-beat 0.5s infinite linear;
+    }
   }
 
-  .fa-calendar-days {
-    color: $primary;
-  }
-
-  a {
-    font-size: 1.1rem;
+  .fa-trash {
+    color: darken($red, 10);
   }
 }
