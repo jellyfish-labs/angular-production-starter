@@ -53,12 +53,10 @@ $loading-icon-suffix-width: 30px;
     sl-icon {
       transition: color 0.3s ease;
     }
+  }
 
-    &:hover {
-      sl-icon {
-        color: var(--icons-color-hover);
-      }
-    }
+  sl-input:not([disabled]):hover sl-icon {
+    color: var(--icons-color-hover);
   }
 
   sl-input.ng-invalid.ng-touched:not(form) {
